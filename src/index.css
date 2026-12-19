@@ -137,5 +137,5 @@ img {
   .page-in, .fade-scale { animation: none; }
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
-  .marquee-track, .floaty { animation: none; }
+  .floaty { animation: none; }
 }
